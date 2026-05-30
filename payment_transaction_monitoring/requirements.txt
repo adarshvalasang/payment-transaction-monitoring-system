@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────────────────────────
+# Payment Transaction Monitoring System – Python dependencies
+# ──────────────────────────────────────────────────────────────────
+
+# Web framework
+Flask==3.0.3
+Werkzeug==3.0.3
+
+# ORM & database
+SQLAlchemy==2.0.36
+# SQLite driver is part of Python's stdlib – no extra package needed
+
+# Data analysis & numerics
+pandas==2.2.3
+numpy==2.1.3
+
+# Configuration helpers
+python-dotenv==1.0.1
+
+# Production WSGI server (optional for local dev)
+gunicorn==23.0.0
+
+# ──────────────────────────────────────────────────────────────────
+# Development / testing
+# ──────────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-flask==1.3.0

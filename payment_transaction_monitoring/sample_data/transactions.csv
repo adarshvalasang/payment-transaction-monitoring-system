@@ -1,0 +1,51 @@
+transaction_id,user_id,amount,transaction_type,timestamp,location,status
+txn-0001,USR001,250.00,debit,2024-01-15T08:30:00,New York,completed
+txn-0002,USR002,12500.00,transfer,2024-01-15T09:00:00,Miami,completed
+txn-0003,USR001,75.50,debit,2024-01-15T09:05:00,New York,completed
+txn-0004,USR001,120.00,debit,2024-01-15T09:07:00,New York,completed
+txn-0005,USR001,300.00,credit,2024-01-15T09:09:00,New York,completed
+txn-0006,USR001,450.00,debit,2024-01-15T09:10:00,New York,completed
+txn-0007,USR001,200.00,withdrawal,2024-01-15T09:11:00,New York,completed
+txn-0008,USR003,8900.00,transfer,2024-01-15T10:00:00,Lagos,completed
+txn-0009,USR004,500.00,debit,2024-01-15T11:00:00,Chicago,completed
+txn-0010,USR005,15000.00,transfer,2024-01-15T11:30:00,Moscow,completed
+txn-0011,USR002,320.00,debit,2024-01-15T12:00:00,Los Angeles,completed
+txn-0012,USR006,2500.00,credit,2024-01-15T13:00:00,Houston,completed
+txn-0013,USR007,50.00,debit,2024-01-15T13:30:00,Phoenix,completed
+txn-0014,USR008,11000.00,transfer,2024-01-15T14:00:00,Beijing,completed
+txn-0015,USR003,400.00,debit,2024-01-15T14:30:00,Lagos,completed
+txn-0016,USR009,175.00,credit,2024-01-15T15:00:00,Philadelphia,completed
+txn-0017,USR010,22000.00,transfer,2024-01-15T15:30:00,Dubai,completed
+txn-0018,USR001,95.00,debit,2024-01-16T08:00:00,New York,completed
+txn-0019,USR004,670.00,debit,2024-01-16T08:45:00,Chicago,completed
+txn-0020,USR005,380.00,credit,2024-01-16T09:00:00,San Antonio,completed
+txn-0021,USR011,9500.00,transfer,2024-01-16T09:30:00,Nairobi,completed
+txn-0022,USR002,1200.00,debit,2024-01-16T10:00:00,Los Angeles,completed
+txn-0023,USR012,55.00,debit,2024-01-16T10:15:00,San Diego,completed
+txn-0024,USR006,3400.00,transfer,2024-01-16T11:00:00,Houston,completed
+txn-0025,USR013,13500.00,transfer,2024-01-16T11:45:00,Tehran,completed
+txn-0026,USR007,88.00,debit,2024-01-16T12:00:00,Phoenix,completed
+txn-0027,USR008,500.00,credit,2024-01-16T12:30:00,New York,completed
+txn-0028,USR014,7800.00,transfer,2024-01-16T13:00:00,Caracas,completed
+txn-0029,USR009,220.00,debit,2024-01-16T13:30:00,Philadelphia,completed
+txn-0030,USR010,640.00,credit,2024-01-16T14:00:00,Chicago,completed
+txn-0031,USR015,18000.00,transfer,2024-01-17T08:00:00,Pyongyang,completed
+txn-0032,USR001,340.00,debit,2024-01-17T08:30:00,New York,completed
+txn-0033,USR003,760.00,credit,2024-01-17T09:00:00,Houston,completed
+txn-0034,USR004,1100.00,transfer,2024-01-17T09:30:00,Chicago,completed
+txn-0035,USR011,425.00,debit,2024-01-17T10:00:00,Los Angeles,completed
+txn-0036,USR012,5600.00,transfer,2024-01-17T10:45:00,Havana,completed
+txn-0037,USR002,290.00,debit,2024-01-17T11:00:00,Los Angeles,completed
+txn-0038,USR005,840.00,credit,2024-01-17T11:30:00,San Antonio,completed
+txn-0039,USR013,175.00,debit,2024-01-17T12:00:00,New York,completed
+txn-0040,USR006,2100.00,withdrawal,2024-01-17T12:30:00,Houston,completed
+txn-0041,USR016,10500.00,transfer,2024-01-17T13:00:00,Minsk,completed
+txn-0042,USR007,65.00,debit,2024-01-17T13:30:00,Phoenix,completed
+txn-0043,USR008,890.00,credit,2024-01-17T14:00:00,New York,completed
+txn-0044,USR017,320.00,debit,2024-01-17T14:30:00,Chicago,completed
+txn-0045,USR009,1450.00,transfer,2024-01-17T15:00:00,Philadelphia,completed
+txn-0046,USR018,25000.00,transfer,2024-01-18T08:00:00,Accra,completed
+txn-0047,USR001,480.00,debit,2024-01-18T08:30:00,New York,completed
+txn-0048,USR010,730.00,credit,2024-01-18T09:00:00,Chicago,completed
+txn-0049,USR011,3200.00,transfer,2024-01-18T09:30:00,Los Angeles,completed
+txn-0050,USR019,9800.00,transfer,2024-01-18T10:00:00,Bogota,completed
